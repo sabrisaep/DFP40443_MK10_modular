@@ -1,30 +1,15 @@
 <?php
-if (session_status() === PHP_SESSION_NONE) {
-    session_start();
-}
-
-if ($_SERVER['REQUEST_METHOD'] == 'POST') {
-
-    $invoice_no = "INV" . date("Ymd") . rand(100,999);
-
-    $_SESSION['invois_data'] = [
-        'invoice_no' => $invoice_no,
-        'nama_pelanggan' => $_POST['nama_pelanggan']
-    ];
-
-    header("Location: index.php?menu=invois");
-    exit();
-}
+require_once __DIR__ . '/../function/tempah.php';
+prosesTempahan();
+include __DIR__ . '/../data/produk.php';
 ?>
-
-<?php include "data/produk.php"; ?>
 
 <h1 class="page-title">Borang Tempahan</h1>
 <form method="POST">
     <div class="product-grid">
         <?php foreach ($data as $produk): ?>
-            <?php include "components/product-card.php"; ?>
-            <?php endforeach; ?>
+            <?php include __DIR__ . '/../components/product-card.php'; ?>
+        <?php endforeach; ?>
     </div>
     
     <div class="checkout-section">
