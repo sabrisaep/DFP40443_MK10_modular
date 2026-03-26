@@ -13,4 +13,8 @@
 7. Sediakan nota ringkas dalam *Pull Request*:
    - Apakah yang anda modularkan?
    - Mengapa struktur itu lebih baik?
-   
+
+   ALIYA NATASHA BINTI MOHAMAD BASRI <br>
+   18DIT24F1010 <br>
+   DIT4E <br>
+   DIT4E_18DIT24F1010_AliyaNatasha
