@@ -5,10 +5,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 function dapatkanInvois() {
     if (!isset($_SESSION['invois_data'])) {
-        echo "<script>
-        alert('Invois belum ada kerana belum ada tempahan.');
-        window.location='index.php?menu=tempah';
-        </script>";
+        header("Location: index.php?menu=tempah");
         exit();
     }
     return $_SESSION['invois_data'];

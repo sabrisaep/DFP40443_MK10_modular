@@ -213,6 +213,12 @@
         border-bottom:1px solid #eee;
     }
 
+    .invoice-table img
+    {
+        border-radius:5px;
+        box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    }
+
     .text-right
     {
         text-align:right;
@@ -221,6 +227,23 @@
     .text-center
     {
         text-align:center;
+    }
+
+    .instruction-link
+    {
+        color:#e44d26;
+        text-decoration:none;
+        border-bottom:2px solid #e44d26;
+        transition:all 0.3s ease;
+        cursor:pointer;
+    }
+
+    .instruction-link:hover
+    {
+        color:#fff;
+        background-color:#e44d26;
+        padding:2px 5px;
+        border-radius:3px;
     }
 
     /* FOOTER */

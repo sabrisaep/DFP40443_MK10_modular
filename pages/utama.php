@@ -13,5 +13,5 @@
 
 <div class="instructions-section">
     <h3>Cara Membuat Tempahan</h3>
-    <p> Selamat datang ke Biskut Klasik! Untuk membuat tempahan, klik menu <strong>Tempah</strong>, pilih kuantiti dan tekan <strong>Teruskan</strong>. </p>
+    <p> Selamat datang ke Biskut Klasik! Untuk membuat tempahan, klik menu <a href="index.php?menu=tempah" class="instruction-link"><strong>Tempah</strong></a>, pilih kuantiti dan tekan <strong>Teruskan</strong></a>. </p>
 </div>
