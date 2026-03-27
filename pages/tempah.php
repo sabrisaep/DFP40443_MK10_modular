@@ -2,19 +2,18 @@
 
 <h1 class="title-center">Borang Tempahan</h1>
 
-<form method="POST" action="process/tempah_process.php">
+<form method="POST" action="process/tempah_process.php" onsubmit="return semakTempahan()">
     <div class="form-grid">
         <?php foreach ($data as $produk): ?>
             <div class="card-box">
-                <img src="gambar/<?= $produk['gambar'] ?>" class="produk-img">
-                <h3><?= $produk['nama'] ?></h3>
+                <h3><?= htmlspecialchars($produk['nama']) ?></h3>
 
                 <?php foreach ($produk['harga'] as $saiz => $harga): ?>
                     <div class="row-between">
-                        <div>
-                            <?= ucwords(str_replace('_', ' ', $saiz)) ?><br>
-                            <span class="price">RM <?= number_format($harga, 2) ?></span>
-                        </div>
+                        <label>
+                            <?= ucfirst(str_replace('_', ' ', $saiz)) ?> 
+                            (RM <?= number_format($harga, 2) ?>)
+                        </label>
 
                         <input type="number" 
                                name="tempahan[<?= $produk['id'] ?>][<?= $saiz ?>]" 
@@ -29,14 +28,12 @@
     </div>
 
     <div class="summary-box">
-        <div class="row-between">
-            <span>Jumlah Harga:</span>
-            <strong id="total-price">RM 0.00</strong>
-        </div>
-
-        <label>Nama Penuh:</label>
-        <input type="text" name="nama_pelanggan" required class="full-input">
-
+        <h3>Jumlah: <span id="total-price">RM 0.00</span></h3>
+        
+        <input type="text" name="namapelanggan" placeholder="Nama Penuh" required class="full-input">
+        
         <button type="submit" class="full-btn">Teruskan</button>
     </div>
 </form>
+
+<script src="js/script.js"></script>
