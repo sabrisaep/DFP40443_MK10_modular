@@ -213,22 +213,6 @@
         border-bottom:1px solid #eee;
     }
 
-    .invoice-table img
-    {
-        border-radius:5px;
-        box-shadow:0 2px 4px rgba(0,0,0,0.1);
-    }
-
-    .text-right
-    {
-        text-align:right;
-    }
-
-    .text-center
-    {
-        text-align:center;
-    }
-
     .instruction-link
     {
         color:#e44d26;
@@ -262,7 +246,6 @@
     {
         .header-wrapper,
         .main-footer,
-        .action-buttons,
         .nav-menu{
         display:none!important;
     }
